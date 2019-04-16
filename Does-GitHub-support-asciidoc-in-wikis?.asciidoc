@@ -1,1 +1,0 @@
-TIP: Change the Edit mode when editing online, or use the `.adoc` extension when creating files locally
